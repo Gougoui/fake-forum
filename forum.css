@@ -1,0 +1,21 @@
+*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:"Microsoft YaHei",sans-serif;background:#000;color:#fff;line-height:1.6;padding-bottom:60px}
+a{color:#fff;text-decoration:none}
+button{cursor:pointer;border:none;background:#222;color:#fff;padding:6px 12px;border-radius:4px}
+button.active{background:#555}
+header{padding:20px 20px 0 20px}
+header h1{font-size:26px;margin-bottom:10px}
+.notice p{font-size:14px;color:#aaa}
+.post{padding:20px;border-bottom:1px solid #333}
+.post-content{font-size:16px}
+.comments{padding:20px}
+.tabs{margin:10px 0}
+#comment-list .cmt{margin-bottom:18px}
+#comment-list .avatar{width:40px;height:40px;border-radius:50%;margin-right:10px;vertical-align:top}
+#comment-list .cmt-header{display:flex;align-items:center;margin-bottom:6px}
+#comment-list .name{font-weight:bold;margin-right:10px}
+#comment-list .time{font-size:12px;color:#999}
+#comment-list .text{font-size:15px;margin-left:50px}
+#comment-list .reply{margin-left:50px;margin-top:8px;padding-left:12px;border-left:2px solid #444}
+.space-dog{position:fixed;left:0;bottom:0;width:200px;height:200px;background:url(../img/space-dog.png) no-repeat center/contain;pointer-events:none;opacity:.25}
+@media(max-width:600px){.space-dog{display:none}}
